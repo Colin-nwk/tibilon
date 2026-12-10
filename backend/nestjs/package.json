@@ -18,13 +18,13 @@
   
   "dependencies": {
     "@nestjs/common": "^9.0.0",
-    "@nestjs/core": "^9.0.0",
-    "@nestjs/platform-express": "^9.0.0",
+    "@nestjs/core": "^12.6.3",
+    "@nestjs/platform-express": "^12.6.3",
     "reflect-metadata": "^0.1.13",
     "rxjs": "^7.2.0"
   },
   "devDependencies": {
-    "@nestjs/testing": "^9.0.0",
+    "@nestjs/testing": "^12.6.3",
     "@babel/core": "7.20.7",
     "@babel/node": "7.20.7",
     "@babel/plugin-proposal-decorators": "7.20.7",
